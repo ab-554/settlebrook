@@ -97,6 +97,13 @@ export const BLOG_POSTS: BlogPost[] = [
     publishDate: '2026-11-26',
   },
   {
+    slug: '/blog/colorado-workers-compensation-rates/',
+    title: "Colorado Workers' Compensation Rates for 2026-2027",
+    description:
+      "Colorado work comp rates for injuries on or after July 1, 2026: $1,464.12 weekly maximum, the $459.45 scheduled rate, benefit caps, and worked examples.",
+    publishDate: '2026-12-07',
+  },
+  {
     slug: '/blog/ppd-settlement-calculator-guide/',
     title: 'PPD Settlement Calculator & Payout Guide',
     description:

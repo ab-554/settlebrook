@@ -3166,7 +3166,8 @@ export default async function StateWorkersCompPage({ params }: { params: Promise
               <p style={{ color: 'var(--ink-2)', lineHeight: '1.8', marginBottom: '18px' }}>
                 <strong style={{ color: 'var(--ink)' }}>2026-2027 maximum.</strong> The rate is capped at 91% of the state average weekly wage. Under the Division&apos;s 2026 Max Benefits Order, that ceiling is <strong style={{ color: 'var(--ink)' }}>${stateData.weeklyCapAmount.toLocaleString()} a week</strong>, effective July 1, 2026 through June 30, 2027 — you need to earn at least $2,196.18 a week to hit it (
                 <a href="https://codwc.box.com/s/9def89oiq7q4z24v2y4axffrgfuehf5g" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)' }}>DOWC 2026 Max Benefits Order</a>
-                ). Colorado&apos;s order does not publish a separate statutory minimum dollar floor for TTD the way some states do.
+                ). Colorado&apos;s order does not publish a separate statutory minimum dollar floor for TTD the way some states do. Every 2026-2027 figure from the order is listed in our{' '}
+                <Link href="/blog/colorado-workers-compensation-rates/" style={{ color: 'var(--primary)' }}>Colorado workers&apos; compensation rates table</Link>.
               </p>
               <p style={{ color: 'var(--ink-2)', lineHeight: '1.8', marginBottom: '18px' }}>
                 <strong style={{ color: 'var(--ink)' }}>Waiting period.</strong> The first 3 days off work go unpaid. But if the disability lasts more than two weeks, payment becomes retroactive all the way back to your first day off (
