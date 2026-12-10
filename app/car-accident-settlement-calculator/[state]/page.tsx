@@ -70,11 +70,8 @@ export async function generateMetadata({
   const pageTitle = `${stateData.name} Car Accident Settlement Calculator — Free Tool`
 
   // State-specific description (~155 chars)
-  const noFaultSuffix = stateData.isNoFaultState
-    ? ` ${stateData.name} is a no-fault insurance state — PIP rules apply.`
-    : ''
   const description = (
-    `Free ${stateData.name} car accident settlement calculator. Estimate damages under ${stateData.faultRuleLabel} rules, ${stateData.statuteOfLimitations}-year SOL.${noFaultSuffix} Instant results.`
+    `Free ${stateData.name} car accident settlement calculator. Covers ${stateData.faultRuleLabel} rules and the ${stateData.statuteOfLimitations}-year filing deadline.${stateData.isNoFaultState ? ' No-fault state.' : ' No signup.'}`
   ).slice(0, 155)
 
   return {
@@ -226,11 +223,8 @@ export default async function StateCarAccidentPage({ params }: { params: Promise
   const canonicalUrl = `/car-accident-settlement-calculator/${stateData.slug}/`
 
   // State-specific description for schema (mirrors generateMetadata logic)
-  const noFaultSuffix = stateData.isNoFaultState
-    ? ` ${stateData.name} is a no-fault insurance state — PIP rules apply.`
-    : ''
   const schemaDescription = (
-    `Free ${stateData.name} car accident settlement calculator. Estimate damages under ${stateData.faultRuleLabel} rules, ${stateData.statuteOfLimitations}-year SOL.${noFaultSuffix} Instant results.`
+    `Free ${stateData.name} car accident settlement calculator. Covers ${stateData.faultRuleLabel} rules and the ${stateData.statuteOfLimitations}-year filing deadline.${stateData.isNoFaultState ? ' No-fault state.' : ' No signup.'}`
   ).slice(0, 155)
 
   // ── JSON-LD schemas ────────────────────────────────────────────────────────

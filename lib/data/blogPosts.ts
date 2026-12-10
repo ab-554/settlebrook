@@ -77,9 +77,9 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: '/blog/impairment-rating-payout-calculator/',
-    title: 'Impairment Rating Payout: How a % Becomes Dollars',
+    title: 'Impairment Rating Payout Chart & Calculator: % to Dollars',
     description:
-      "How a workers' comp impairment rating turns into weeks and dollars. Texas worked example with 2026-27 rates, plus Colorado and California rules.",
+      "What an impairment rating pays in workers' comp: a Texas payout chart with 2026-27 rates, the formula behind it, and a calculator for your own wage.",
     publishDate: '2026-10-29',
   },
   {

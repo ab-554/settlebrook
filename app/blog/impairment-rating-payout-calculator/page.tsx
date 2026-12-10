@@ -63,9 +63,13 @@ const TEXAS_CHART_ROWS = TEXAS_CHART_RATINGS.map((rating) => {
   }
 })
 
-const pageTitle = "Impairment Rating Payout: How a % Becomes Dollars"
+// 2026-12-11: title and description reworded for click-through; the post ranks
+// near position 12 for "impairment rating payout calculator" and the old title
+// named neither the chart nor the calculator. Previous title:
+// "Impairment Rating Payout: How a % Becomes Dollars".
+const pageTitle = "Impairment Rating Payout Chart & Calculator: % to Dollars"
 const metaDescription =
-  "How a workers' comp impairment rating turns into weeks and dollars. Texas worked example with 2026-27 rates, plus Colorado and California rules."
+  "What an impairment rating pays in workers' comp: a Texas payout chart with 2026-27 rates, the formula behind it, and a calculator for your own wage."
 
 export const metadata: Metadata = {
   title: pageTitle,
