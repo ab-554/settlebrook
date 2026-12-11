@@ -104,6 +104,13 @@ export const BLOG_POSTS: BlogPost[] = [
     publishDate: '2026-12-07',
   },
   {
+    slug: '/blog/realistic-settlement-calculator/',
+    title: 'Realistic Settlement Calculator: How Close Is the Estimate?',
+    description:
+      'What an online settlement calculator gets right, the five things it cannot see, and how to make your own injury estimate more realistic.',
+    publishDate: '2026-12-11',
+  },
+  {
     slug: '/blog/ppd-settlement-calculator-guide/',
     title: 'PPD Settlement Calculator & Payout Guide',
     description:
