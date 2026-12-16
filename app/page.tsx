@@ -15,19 +15,20 @@ import BalancedGrid from '@/components/ui/BalancedGrid'
 import StateList from '@/components/ui/StateList'
 import { getLatestBlogPosts, getPostDisplayDate } from '@/lib/data/blogPosts'
 
-// 2026-12-11: title and description reworded for click-through. Search Console
-// (Nov 11 – Dec 8) showed the homepage at position ~10 for "accident settlement
-// calculator" (1,239 impressions) and "claim payout calculator" (337) with zero
-// clicks; the old title said "Personal Injury" only, so the listing did not
-// echo either search. Previous title, for an easy revert:
-// 'Free Personal Injury Settlement Calculators — Settlebrook'.
+// Title history. On 2026-12-11 the title was changed to
+// 'Free Accident & Personal Injury Settlement Calculator — Settlebrook' to win
+// clicks on "accident settlement calculator" (position ~10, zero clicks).
+// Search Console then showed that query fall from ~100 impressions a day at
+// position 10 to 2 a day at position 35+ within three days, so the original
+// title and description were restored on 2026-12-16. Do not reword this title
+// for click-through again without a plan to watch the ranking daily.
 export const metadata: Metadata = {
-  title: 'Free Accident & Personal Injury Settlement Calculator — Settlebrook',
+  title: 'Free Personal Injury Settlement Calculators — Settlebrook',
   description:
-    "Free accident settlement calculator for US injury claims. Estimate a car accident, pain and suffering or workers' comp claim payout in minutes. No signup.",
+    'Free personal injury settlement calculators for USA accident victims. Estimate pain and suffering damages, car accident settlements, and workers comp settlements instantly.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Free Accident & Personal Injury Settlement Calculator — Settlebrook',
+    title: 'Free Personal Injury Settlement Calculators — Settlebrook',
     description: 'Estimate your injury settlement in seconds. Free tools for pain and suffering, car accident, and workers comp claims, built for any US state.',
     url: 'https://www.settlebrook.com/',
     siteName: 'Settlebrook',
