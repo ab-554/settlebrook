@@ -111,6 +111,13 @@ export const BLOG_POSTS: BlogPost[] = [
     publishDate: '2026-12-11',
   },
   {
+    slug: '/blog/bodily-injury-settlement-calculator/',
+    title: 'Bodily Injury Settlement Calculator: What a BI Claim Covers',
+    description:
+      'How a bodily injury claim is valued, what the at-fault driver’s BI coverage pays for, and how policy limits cap the number a calculator gives you.',
+    publishDate: '2026-12-17',
+  },
+  {
     slug: '/blog/ppd-settlement-calculator-guide/',
     title: 'PPD Settlement Calculator & Payout Guide',
     description:
