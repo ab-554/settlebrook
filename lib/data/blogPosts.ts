@@ -118,6 +118,27 @@ export const BLOG_POSTS: BlogPost[] = [
     publishDate: '2026-12-17',
   },
   {
+    slug: '/blog/knee-injury-settlement-calculator/',
+    title: 'Knee Injury Settlement Calculator: Work Injury vs. Accident',
+    description:
+      "What a knee injury pays: workers' comp weeks for a leg in six states with 2026 rates, a 20% rating worked out, and how an accident claim is valued.",
+    publishDate: '2026-12-21',
+  },
+  {
+    slug: '/blog/mmi-settlement-calculator/',
+    title: "MMI Settlement Calculator: What Workers' Comp Pays After MMI",
+    description:
+      'What changes at maximum medical improvement: when weekly checks stop, how the impairment rating becomes dollars, and Texas and Colorado worked examples.',
+    publishDate: '2026-12-24',
+  },
+  {
+    slug: '/blog/workers-comp-back-injury-settlement/',
+    title: "Workers' Comp Back Injury Settlement: How It Is Calculated",
+    description:
+      'Why a back injury has no scheduled weeks, how Texas, Georgia, Colorado and Minnesota pay a whole-body rating in 2026, and a 10% rating worked out.',
+    publishDate: '2026-12-28',
+  },
+  {
     slug: '/blog/ppd-settlement-calculator-guide/',
     title: 'PPD Settlement Calculator & Payout Guide',
     description:
